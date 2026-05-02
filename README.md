@@ -103,4 +103,4 @@ python main.py --source path/to/video.mp4
 This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
-*Developed with ❤️ by the GuardEye Team*
+*Developed by the GuardEye Team(Palak Aeron, Nitya Gupta)*
