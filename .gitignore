@@ -1,0 +1,17 @@
+node_modules
+dist
+.env
+*.pyc
+__pycache__
+backend/db/*.db
+backend/db/*.csv
+backend/db/*.pdf
+backend/processed/*
+backend/uploads/*
+backend/violations/*
+output/
+testimage/
+.DS_Store
+*.log
+.vscode/
+.idea/

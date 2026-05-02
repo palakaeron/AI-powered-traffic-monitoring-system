@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-bg-light: #f8fafc;
+  --color-card-bg: #ffffff;
+  --color-border-light: #e2e8f0;
+}
+
+body {
+  @apply bg-[#f8fafc] text-slate-900 min-h-screen font-sans;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.sidebar-shadow {
+  box-shadow: 4px 0 6px -1px rgba(0, 0, 0, 0.02);
+}
